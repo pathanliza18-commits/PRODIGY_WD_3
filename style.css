@@ -1,0 +1,18 @@
+:root{--board:#2b3a32;--chalk:#f4f1e8;--x:#ffd36e;--o:#8fd3ff}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:"Caveat Brush",cursive;background:var(--board);color:var(--chalk);min-height:100vh;display:flex;justify-content:center;align-items:center;padding:20px;
+ background-image:radial-gradient(rgba(255,255,255,.04) 1px,transparent 1px);background-size:6px 6px}
+main{text-align:center;width:100%;max-width:360px}
+h1{font-size:3.4rem}
+.modes{display:flex;gap:10px;justify-content:center;margin:10px 0}
+button{font:inherit;font-size:1.3rem;background:none;color:var(--chalk);border:2px dashed var(--chalk);padding:6px 16px;cursor:pointer;border-radius:8px}
+button.active,button:hover{background:var(--chalk);color:var(--board)}
+#status{font-size:1.8rem;margin:10px 0}
+#board{display:grid;grid-template-columns:repeat(3,1fr);aspect-ratio:1}
+.cell{font-size:4rem;display:flex;align-items:center;justify-content:center;border:0;border-radius:0;padding:0}
+.cell:hover{background:rgba(255,255,255,.06);color:inherit}
+.cell:nth-child(-n+6){border-bottom:3px solid var(--chalk)}
+.cell:not(:nth-child(3n)){border-right:3px solid var(--chalk)}
+.cell.X{color:var(--x)}.cell.O{color:var(--o)}
+.cell.win{background:rgba(255,255,255,.15)}
+.score{font-size:1.5rem;margin:16px 0}
